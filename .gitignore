@@ -1,0 +1,73 @@
+# Virtual environments
+llm-venv/
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local application data
+local_data/
+
+tiktoken_cache/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Python packaging
+pip-wheel-metadata/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# User-specific settings
+settings-local.yaml
+
+# Large model files
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+
+
+# Generated files
+*.bak
+*.old

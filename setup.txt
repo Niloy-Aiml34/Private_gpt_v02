@@ -1,0 +1,27 @@
+## create Virtual Environment
+
+python -m venv llm_venv 
+
+## Activate It
+
+./llm_venv/Scripts/Activate  
+
+
+## Installation
+
+step1:
+
+open installation_package.bat , replace path with path of your python-packages
+./installation_package.bat   
+
+step2:
+ 
+ open ui_requirements , replace path with path of your python-packages, copy the code and paste in terminal and run it.
+
+
+## Running the App:
+
+poetry run python -m private_gpt  
+
+go to http://localhost:8001/
+

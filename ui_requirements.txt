@@ -1,0 +1,8 @@
+pip install --no-index --find-links="C:/Users/NILOY DAS/Desktop/PROGAMING/privateGPT/python-package/privategpt"-required `
+  pydantic==2.7.1 `
+  fastapi==0.110.0 `
+  gradio==4.29.0 `
+  starlette==0.36.3 `
+  anyio==4.4.0 `
+  llama-index-core==0.11.13.post1 `
+  pydantic-settings==2.5.2
